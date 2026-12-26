@@ -331,6 +331,11 @@ stateDiagram-v2
 
 ## 16. Deployment Architecture
 
+- **Frontend (Vercel):** `https://twiggy-genie-jet-omega.vercel.app`
+- **Backend & MCP (Render):** `https://twiggy-genie-api-cc8a.onrender.com` (MCP at `/mcp`, health at `/api/health`)
+- **Repository (GitHub):** `https://github.com/TiwariRohan2005/TwiggyApp`
+- **Cold-start note:** Render's free tier spins down after inactivity; the initial request after sleep may take 30–60 seconds.
+
 ```mermaid
 flowchart LR
   GH["GitHub Repository"] --> V["Vercel (React Frontend / dist)"]

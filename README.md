@@ -6,6 +6,20 @@ An AI-powered food ordering web application built with the **MERN stack**, the o
 
 ---
 
+## Live Deployment
+
+| Service | URL |
+| --- | --- |
+| **Live Application (Vercel)** | https://twiggy-genie-jet-omega.vercel.app |
+| **Backend API (Render)** | https://twiggy-genie-api-cc8a.onrender.com |
+| **Health Check** | https://twiggy-genie-api-cc8a.onrender.com/api/health |
+| **MCP Endpoint (Streamable HTTP)** | https://twiggy-genie-api-cc8a.onrender.com/mcp |
+| **GitHub Repository** | https://github.com/TiwariRohan2005/TwiggyApp |
+
+> **Render Free-Tier Cold Starts:** The backend runs on Render's free tier, which sleeps after ~15 minutes of inactivity. The first request after idle may take **30–60 seconds** to wake up; subsequent requests respond normally.
+
+---
+
 ## Overview
 
 Food delivery users often struggle to filter menus safely across dietary rules, allergens, budgets, and restaurant hours. **Twiggy Genie** combines a full manual food-ordering UI with a conversational AI assistant (**Genie**) that supports English, Hindi, and Hinglish — while enforcing every safety and consent rule deterministically in the backend.

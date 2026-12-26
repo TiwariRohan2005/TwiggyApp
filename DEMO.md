@@ -3,9 +3,12 @@
 A concise 5–7 minute walkthrough for project evaluation or viva.
 
 ## Before the Demo
-1. Start backend (`cd backend && npm run dev` → `http://localhost:5000`).
-2. Start frontend (`cd frontend && npm run dev` → `http://localhost:5173`).
-3. Verify `GET http://localhost:5000/api/health` shows `"database": "connected"`.
+You can run against either the **live deployment** or localhost:
+
+- **Live App:** https://twiggy-genie-jet-omega.vercel.app
+- **Live Health Check:** https://twiggy-genie-api-cc8a.onrender.com/api/health *(first request after idle may take 30–60s due to Render free-tier cold start)*
+- **Live MCP Endpoint:** https://twiggy-genie-api-cc8a.onrender.com/mcp
+- **Local:** start backend (`cd backend && npm run dev` → `http://localhost:5000`) and frontend (`cd frontend && npm run dev` → `http://localhost:5173`).
 
 ## Walkthrough Steps
 
